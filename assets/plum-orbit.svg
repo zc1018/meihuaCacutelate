@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="梅花易数背景">
+  <defs>
+    <radialGradient id="wash" cx="70%" cy="22%" r="78%">
+      <stop offset="0" stop-color="#d9b66f" stop-opacity=".48"/>
+      <stop offset=".34" stop-color="#8a9a8c" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#111410" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e6dcc8"/>
+      <stop offset=".56" stop-color="#bfb39d"/>
+      <stop offset="1" stop-color="#efe7d8"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.4"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="#111410"/>
+  <rect width="1600" height="1000" fill="url(#wash)"/>
+  <g opacity=".18" stroke="url(#paper)" stroke-width="1">
+    <path d="M245 500h1110M800 94v812M408 108l784 784M1192 108 408 892"/>
+    <circle cx="800" cy="500" r="352" fill="none"/>
+    <circle cx="800" cy="500" r="248" fill="none"/>
+    <circle cx="800" cy="500" r="144" fill="none"/>
+  </g>
+  <g opacity=".52" fill="none" stroke="#d6c2a0" stroke-width="10" stroke-linecap="round">
+    <path d="M76 790C286 635 398 474 546 382c96-60 213-89 356-86"/>
+    <path d="M484 418c-68-92-87-186-56-284"/>
+    <path d="M621 344c34-82 104-145 211-190"/>
+    <path d="M882 296c98 42 197 113 299 214"/>
+  </g>
+  <g fill="#ead6b2" opacity=".82" filter="url(#soft)">
+    <circle cx="424" cy="456" r="19"/>
+    <circle cx="455" cy="432" r="12"/>
+    <circle cx="531" cy="372" r="15"/>
+    <circle cx="641" cy="332" r="18"/>
+    <circle cx="745" cy="290" r="11"/>
+    <circle cx="972" cy="329" r="15"/>
+    <circle cx="1064" cy="395" r="13"/>
+    <circle cx="1150" cy="487" r="18"/>
+  </g>
+  <g opacity=".2" stroke="#f3eadc" stroke-width="2">
+    <path d="M230 754c226-28 415-35 567-21 152 14 340 11 565-8"/>
+    <path d="M226 807c268-18 503-21 704-8 174 12 318 6 431-18"/>
+  </g>
+</svg>
